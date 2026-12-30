@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pelicanexalt.github.io/pubg-fps-optimizer/sitemap.xml
